@@ -1,14 +1,10 @@
-# Damaraka Polisetty
+<p align="center"><img src="./assets/holographic-banner.svg" alt="Damaraka Polisetty — Junior Forward Deployed Engineer" width="100%"/></p>
 
-### Junior Forward Deployed Engineer | Applied AI & Enterprise Solutions
+<p align="center"><a href="https://www.linkedin.com/in/damaraka-polisetty/">LinkedIn</a> · Open to worldwide opportunities</p>
 
-**Bridging business requirements and intelligent engineering solutions.**
+> **Understand the problem. Engineer the solution. Measure the impact.**
 
-[LinkedIn](https://www.linkedin.com/in/damaraka-polisetty/) · Open to opportunities worldwide
-
----
-
-## Professional identity
+## 01 / Professional identity
 
 I am an international business management professional transitioning into Forward Deployed Engineering after completing FDE training at Naresh Technologies, India. My UK management experience informs my approach to customer discovery, operational challenges and solution delivery.
 
@@ -16,7 +12,7 @@ I am an international business management professional transitioning into Forwar
 - **Forward Deployed Engineer training** — Naresh Technologies, 2026
 - **Deputy Manager** — Barburrito, United Kingdom, 2024–2026
 
-## Technical focus
+## 02 / Technical focus
 
 | Domain | Training and portfolio focus |
 | --- | --- |
@@ -25,7 +21,7 @@ I am an international business management professional transitioning into Forwar
 | Agentic systems | AI agents, LangGraph, MCP |
 | Engineering delivery | Git, testing, integration, deployment |
 
-## Engineering portfolio roadmap
+## 03 / Engineering portfolio roadmap
 
 | Project | Business problem | Status |
 | --- | --- | --- |
@@ -37,7 +33,7 @@ I am an international business management professional transitioning into Forwar
 
 Each completed project will include source code, architecture, setup instructions, tests and documented limitations.
 
-## Solution delivery approach
+## 04 / Solution delivery approach
 
 ```mermaid
 flowchart TD
@@ -49,7 +45,7 @@ flowchart TD
  F --> B
 ```
 
-## Connect
+## 05 / Connect
 
 Interested in junior FDE, applied AI and AI implementation opportunities in India and internationally.
 
