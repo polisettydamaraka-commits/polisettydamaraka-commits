@@ -3,6 +3,7 @@
 <p align="center">
   <a href="mailto:polisettydamaraka@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-087e8b?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me"/></a>
   <a href="https://www.linkedin.com/in/damaraka-polisetty/"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://polisettydamaraka-commits.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-VIEW_SITE-126E63?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.fourkay.in/"><img src="https://img.shields.io/badge/LIVE_SITE-FOURKAY.IN-111827?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Fourkay.in"/></a>
 </p>
 
@@ -78,6 +79,7 @@ Open to **Junior Forward Deployed Engineer, AI Implementation Associate, Operati
 <p align="center">
   <a href="mailto:polisettydamaraka@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-087e8b?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me"/></a>
   <a href="https://www.linkedin.com/in/damaraka-polisetty/"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://polisettydamaraka-commits.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-VIEW_SITE-126E63?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.fourkay.in/"><img src="https://img.shields.io/badge/LIVE_SITE-FOURKAY.IN-111827?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Fourkay.in"/></a>
 </p>
 
