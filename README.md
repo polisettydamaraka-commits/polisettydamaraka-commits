@@ -21,7 +21,7 @@ Business-minded **AI &amp; Forward Deployed Operations professional** combining 
   - Built &amp; deployed live B2B production website (`fourkay.in`), integrated **ChatGPT, Claude &amp; Gemini** via APIs &amp; **MCP (Model Context Protocol)**, managed 6–7 active SKUs, led B2B buyer/supplier outreach, and produced AI-generated marketing videos.
 - **Deputy Manager** — **Barburrito (The Restaurant Group)**, United Kingdom · `Aug 2024 – Mar 2026` *(Full-time, 45 hrs/wk)*
   - Supported P&amp;L delivery, KPI tracking, rota forecasting, banking, stock control, waste management, recruitment/onboarding, and SOP enforcement achieving **95% compliance targets**.
-- **Forward Deployed AI Engineer (FDE) Training** — **Naresh i Technologies**, Hyderabad · `2026 – Present (In Progress)`
+- **Forward Deployed AI &amp; FDE Training** — **Naresh i Technologies**, Hyderabad · `Nov 2026 – Present (In Progress)`
 - **MSc in International Business Management** — **University of East London**, United Kingdom · `2024`
 
 ## 02 / Technical focus
@@ -38,7 +38,7 @@ Business-minded **AI &amp; Forward Deployed Operations professional** combining 
 | **Dashboards &amp; Applied AI (FDE)** | *In Progress* | React, TypeScript, Production RAG (embeddings, hybrid search, citations, Ragas), AI Agents (LangGraph, tool calling, guardrails) |
 | **Cloud &amp; Delivery (FDE)** | *In Progress* | Docker, CI/CD (GitHub Actions), AWS Deployment, LangSmith Monitoring, Cost &amp; Latency Optimisation |
 
-*(Naresh i Technologies FDE 9-module curriculum started Dec 2026 — actively building toward production mastery.)*
+*(Naresh i Technologies FDE 9-module curriculum started Nov 12, 2026 — actively building toward production mastery.)*
 
 ## 03 / Engineering portfolio &amp; roadmap
 
