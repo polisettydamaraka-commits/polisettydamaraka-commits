@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/holographic-banner.svg" alt="Damaraka Polisetty — Junior Forward Deployed Engineer &amp; AI Operations" width="100%"/></p>
+<p align="center"><img src="./assets/holographic-banner.svg" alt="Damaraka Polisetty — AI Automation Specialist &amp; Junior Forward Deployed Engineer" width="100%"/></p>
 
 <p align="center">
   <a href="mailto:polisettydamaraka@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-087e8b?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me"/></a>
@@ -15,10 +15,12 @@
 
 <img src="./assets/section-01.svg" alt="Professional identity" width="100%"/>
 
-Business-minded **AI &amp; Forward Deployed Operations professional** combining **1.5+ years of UK operations leadership** with hands-on **Python, LLM/API/MCP integrations, and AI-assisted web deployment**. Currently completing the **Forward Deployed AI Engineer (FDE) Training** at Naresh i Technologies (`2026 – Present, In Progress`).
+**AI Automation Specialist &amp; Forward Deployed Operations professional** combining **1.5+ years of UK operations leadership** with hands-on **AI Automation, Python, LLM/API/MCP integrations, and AI-assisted web deployment** across **Fourkay Furniture ([fourkay.in](https://www.fourkay.in/))** and **NutriLoop** (AI food nutrition &amp; allergen compliance SaaS). Currently completing the **Forward Deployed AI Engineer (FDE) Training** at Naresh i Technologies (`Nov 2026 – Present, In Progress`).
 
 - **Business Development &amp; AI Operations Associate** — **Fourkay Furniture** ([fourkay.in](https://www.fourkay.in/)), India · `Mar 2026 – Present`
-  - Built &amp; deployed live B2B production website (`fourkay.in`), integrated **ChatGPT, Claude &amp; Gemini** via APIs &amp; **MCP (Model Context Protocol)**, managed 6–7 active SKUs, led B2B buyer/supplier outreach, and produced AI-generated marketing videos.
+  - Built &amp; deployed live B2B production website (`fourkay.in`), connected **ChatGPT, Claude &amp; Gemini** via APIs &amp; **MCP (Model Context Protocol)**, managed 6–7 active SKUs, led B2B buyer/supplier outreach, and produced AI-generated marketing videos.
+- **Co-Founder** — **NutriLoop — AI Food Intelligence Platform** · `Sep 2024 – Present`
+  - Co-founded an AI-powered SaaS platform aimed at nutrition and allergen compliance automation for the UK food industry; designed the product roadmap integrating compliance management, AI workflow automation, and consumer engagement.
 - **Deputy Manager** — **Barburrito (The Restaurant Group)**, United Kingdom · `Aug 2024 – Mar 2026` *(Full-time, 45 hrs/wk)*
   - Supported P&amp;L delivery, KPI tracking, rota forecasting, banking, stock control, waste management, recruitment/onboarding, and SOP enforcement achieving **95% compliance targets**.
 - **Forward Deployed AI &amp; FDE Training** — **Naresh i Technologies**, Hyderabad · `Nov 2026 – Present (In Progress)`
@@ -32,7 +34,7 @@ Business-minded **AI &amp; Forward Deployed Operations professional** combining 
 
 | Domain | Status | Skills &amp; Focus |
 | --- | --- | --- |
-| **Hands-on / Verified** | **Active** | Python, OpenAI / ChatGPT, Anthropic Claude, Google Gemini, API Integrations, Model Context Protocol (MCP), Prompt Engineering, AI-Assisted Web Deployment (`fourkay.in`), AI Video Creation |
+| **AI Automation &amp; LLMs** | **Active** | AI Automation, AI Workflow Automation, Python, OpenAI / ChatGPT, Anthropic Claude, Google Gemini, API Integrations, Model Context Protocol (MCP), Prompt Engineering, AI-Assisted Web Deployment (`fourkay.in`), AI Video Creation |
 | **Operations &amp; Commercial** | **Active** | P&amp;L Support, KPI Tracking, Compliance (95% Target), SOP Governance, Stock Control &amp; Procurement Coordination, Rota Forecasting, B2B Buyer Outreach, Stakeholder Communication |
 | **Data &amp; Back End (FDE)** | *In Progress* | Pandas, Pydantic, SQL / PostgreSQL, pgvector, REST APIs, FastAPI, OAuth2 / JWT, Webhooks, pytest, Postman |
 | **Dashboards &amp; Applied AI (FDE)** | *In Progress* | React, TypeScript, Production RAG (embeddings, hybrid search, citations, Ragas), AI Agents (LangGraph, tool calling, guardrails) |
@@ -46,7 +48,8 @@ Business-minded **AI &amp; Forward Deployed Operations professional** combining 
 
 | Project | Business problem | Status |
 | --- | --- | --- |
-| [**Fourkay Furniture B2B Platform**](https://www.fourkay.in/) | Live B2B catalogue, bulk quote routing, international sourcing &amp; AI marketing pipeline | **Live** |
+| [**Fourkay Furniture B2B Platform**](https://www.fourkay.in/) | Live B2B catalogue, bulk quote routing, LLM API/MCP automation &amp; AI marketing pipeline | **Live** |
+| **NutriLoop — AI Food Intelligence** | AI-powered SaaS platform for UK food nutrition &amp; allergen compliance automation | **Co-Founder** |
 | AI Support Assistant (RAG + Dashboard) | Answering customer questions accurately from business docs (NareshIT FDE module) | *In Progress* |
 | Invoice &amp; Document Processing Agent | Automating finance team document workflows (NareshIT FDE module) | *Planned* |
 | Sales Ops Agent via MCP | Connecting CRM/sales workflows through MCP tools (NareshIT FDE module) | *Planned* |
@@ -72,9 +75,9 @@ flowchart TD
 
 <img src="./assets/section-05.svg" alt="Connect" width="100%"/>
 
-Open to **Junior Forward Deployed Engineer, AI Implementation Associate, Operations Analyst, Business Operations Associate &amp; Junior Business Analyst** roles across Hyderabad, Bengaluru, and Remote (India / Global).
+Open to **AI Automation Specialist, Junior Forward Deployed Engineer, AI Implementation Associate, Operations Analyst, Business Operations Associate &amp; Junior Business Analyst** roles across Hyderabad, Bengaluru, and Remote (India / Global).
 
-<img src="./assets/contact-panel.svg" alt="Contact Damaraka Polisetty for junior FDE and AI operations opportunities" width="100%"/>
+<img src="./assets/contact-panel.svg" alt="Contact Damaraka Polisetty for AI automation and junior FDE opportunities" width="100%"/>
 
 <p align="center">
   <a href="mailto:polisettydamaraka@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-087e8b?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me"/></a>
