@@ -15,11 +15,11 @@
 
 <img src="./assets/section-01.svg" alt="Professional identity" width="100%"/>
 
-**AI Automation Specialist &amp; Forward Deployed Operations professional** combining **1.5+ years of UK operations leadership** with hands-on **AI Automation, Python, LLM/API/MCP integrations, and AI-assisted web deployment** across **Fourkay Furniture ([fourkay.in](https://www.fourkay.in/))** and **NutriLoop** (AI food nutrition &amp; allergen compliance SaaS). Currently completing the **Forward Deployed AI Engineer (FDE) Training** at Naresh i Technologies (`Nov 2026 – Present, In Progress`).
+**AI Automation Specialist &amp; Forward Deployed Operations professional** combining **1.5+ years of UK operations leadership** with hands-on **AI Automation, Python, LLM/API/MCP integrations, and AI-assisted web deployment** across **Fourkay Furniture ([fourkay.in](https://www.fourkay.in/))** and **NutriLoop** (AI food nutrition &amp; allergen compliance SaaS concept). Currently completing the **Forward Deployed AI Engineer (FDE) Training** at Naresh i Technologies (`Nov 2026 – Present, In Progress`).
 
 - **Business Development &amp; AI Operations Associate** — **Fourkay Furniture** ([fourkay.in](https://www.fourkay.in/)), India · `Mar 2026 – Present`
   - Built &amp; deployed live B2B production website (`fourkay.in`), connected **ChatGPT, Claude &amp; Gemini** via APIs &amp; **MCP (Model Context Protocol)**, managed 6–7 active SKUs, led B2B buyer/supplier outreach, and produced AI-generated marketing videos.
-- **Co-Founder** — **NutriLoop — AI Food Intelligence Platform** · `Sep 2024 – Present`
+- **Co-Founder** — **NutriLoop — AI Food Intelligence Platform (Concept)** · `Sep 2024 – Jun 2025`
   - Co-founded an AI-powered SaaS platform aimed at nutrition and allergen compliance automation for the UK food industry; designed the product roadmap integrating compliance management, AI workflow automation, and consumer engagement.
 - **Deputy Manager** — **Barburrito (The Restaurant Group)**, United Kingdom · `Aug 2024 – Mar 2026` *(Full-time, 45 hrs/wk)*
   - Supported P&amp;L delivery, KPI tracking, rota forecasting, banking, stock control, waste management, recruitment/onboarding, and SOP enforcement achieving **95% compliance targets**.
@@ -49,7 +49,7 @@
 | Project | Business problem | Status |
 | --- | --- | --- |
 | [**Fourkay Furniture B2B Platform**](https://www.fourkay.in/) | Live B2B catalogue, bulk quote routing, LLM API/MCP automation &amp; AI marketing pipeline | **Live** |
-| **NutriLoop — AI Food Intelligence** | AI-powered SaaS platform for UK food nutrition &amp; allergen compliance automation | **Co-Founder** |
+| **NutriLoop — AI Food Intelligence** | AI-powered SaaS platform concept &amp; roadmap for UK food nutrition &amp; allergen compliance automation (Sep 2024 – Jun 2025) | **Co-Founder (Concept)** |
 | AI Support Assistant (RAG + Dashboard) | Answering customer questions accurately from business docs (NareshIT FDE module) | *In Progress* |
 | Invoice &amp; Document Processing Agent | Automating finance team document workflows (NareshIT FDE module) | *Planned* |
 | Sales Ops Agent via MCP | Connecting CRM/sales workflows through MCP tools (NareshIT FDE module) | *Planned* |
