@@ -4,6 +4,7 @@
   <a href="mailto:polisettydamaraka@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-087e8b?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me"/></a>
   <a href="https://www.linkedin.com/in/damaraka-polisetty/"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
   <a href="https://polisettydamaraka-commits.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-VIEW_SITE-126E63?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Portfolio"/></a>
+  <a href="https://fde-services.ai.studio/"><img src="https://img.shields.io/badge/LIVE_APP-FDE_STUDIO-7C3AED?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="FDE Studio"/></a>
   <a href="https://www.fourkay.in/"><img src="https://img.shields.io/badge/LIVE_SITE-FOURKAY.IN-111827?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Fourkay.in"/></a>
 </p>
 
@@ -15,8 +16,10 @@
 
 <img src="./assets/section-01.svg" alt="Professional identity" width="100%"/>
 
-**AI Automation Specialist &amp; Forward Deployed Operations professional** combining **1.5+ years of UK operations leadership** with hands-on **AI Automation, Python, LLM/API/MCP integrations, and AI-assisted web deployment** across **Fourkay Furniture ([fourkay.in](https://www.fourkay.in/))** and **NutriLoop** (AI food nutrition &amp; allergen compliance SaaS concept). Currently completing the **Forward Deployed AI Engineer (FDE) Training** at Naresh i Technologies (`Nov 2026 – Present, In Progress`).
+**AI Automation Specialist &amp; Forward Deployed Operations professional** combining **1.5+ years of UK operations leadership** with hands-on **AI Automation, Python, LLM/API/MCP integrations, and AI-assisted web deployment** across **[FDE Studio](https://fde-services.ai.studio/)** ([source](https://github.com/polisettydamaraka-commits/fde-studio)), **Fourkay Furniture ([fourkay.in](https://www.fourkay.in/))** and **NutriLoop** (AI food nutrition &amp; allergen compliance SaaS concept). Currently completing the **Forward Deployed AI Engineer (FDE) Training** at Naresh i Technologies (`Nov 2026 – Present, In Progress`).
 
+- **Creator** — **[FDE Studio](https://fde-services.ai.studio/)** ([GitHub](https://github.com/polisettydamaraka-commits/fde-studio)) · `Jan 2027` *(Google DeepMind &amp; Cerebral Valley Gemini API New Year Virtual Hackathon)*
+  - Full-stack multimodal AI engineering workbench (React, TypeScript, Express, Gemini Interactions API — `gemini-3.5-flash-lite` default + dynamic 5-model selector &amp; `gemini-3.5-transcribe`) turning notes, audio, and photos into blueprints, sandboxed HTML/JS prototypes, QA audits, `.zip` handover kits, and multilingual PDF proposals across 6 languages.
 - **Business Development &amp; AI Operations Associate** — **Fourkay Furniture** ([fourkay.in](https://www.fourkay.in/)), India · `Mar 2026 – Present`
   - Built &amp; deployed live B2B production website (`fourkay.in`), connected **ChatGPT, Claude &amp; Gemini** via APIs &amp; **MCP (Model Context Protocol)**, managed 6–7 active SKUs, led B2B buyer/supplier outreach, and produced AI-generated marketing videos.
 - **Co-Founder** — **NutriLoop — AI Food Intelligence Platform (Concept)** · `Sep 2024 – Jun 2025`
@@ -48,6 +51,7 @@
 
 | Project | Business problem | Status |
 | --- | --- | --- |
+| [**FDE Studio — AI Forward Deployed Engineering Workbench**](https://fde-services.ai.studio/) ([Repo](https://github.com/polisettydamaraka-commits/fde-studio)) | Zero-login multimodal workbench (7 rate-limited Gemini routes, dynamic 5-model selector defaulting to `gemini-3.5-flash-lite`, `gemini-3.5-transcribe`, sandboxed preview, QA audit, `.zip` handover &amp; multilingual PDFs, MIT) | **Live · Featured** |
 | [**Fourkay Furniture B2B Platform**](https://www.fourkay.in/) | Live B2B catalogue, bulk quote routing, LLM API/MCP automation &amp; AI marketing pipeline | **Live** |
 | **NutriLoop — AI Food Intelligence** | AI-powered SaaS platform concept &amp; roadmap for UK food nutrition &amp; allergen compliance automation (Sep 2024 – Jun 2025) | **Co-Founder (Concept)** |
 | AI Support Assistant (RAG + Dashboard) | Answering customer questions accurately from business docs (NareshIT FDE module) | *In Progress* |
@@ -83,6 +87,7 @@ Open to **AI Automation Specialist, Junior Forward Deployed Engineer, AI Impleme
   <a href="mailto:polisettydamaraka@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-087e8b?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me"/></a>
   <a href="https://www.linkedin.com/in/damaraka-polisetty/"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
   <a href="https://polisettydamaraka-commits.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-VIEW_SITE-126E63?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Portfolio"/></a>
+  <a href="https://fde-services.ai.studio/"><img src="https://img.shields.io/badge/LIVE_APP-FDE_STUDIO-7C3AED?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="FDE Studio"/></a>
   <a href="https://www.fourkay.in/"><img src="https://img.shields.io/badge/LIVE_SITE-FOURKAY.IN-111827?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Fourkay.in"/></a>
 </p>
 
